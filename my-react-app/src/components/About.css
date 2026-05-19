@@ -1,0 +1,10 @@
+.about-page {
+  background-color: var(--bg-color-secondary);
+}
+
+.about-content {
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.8;
+  font-size: 1.1em;
+}

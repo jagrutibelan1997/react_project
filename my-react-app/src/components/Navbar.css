@@ -1,0 +1,155 @@
+.navbar {
+  background-color: var(--bg-color-light);
+  box-shadow: var(--shadow-light);
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  font-size: 1.5em;
+  font-weight: 700;
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.navbar-logo {
+  height: 40px; /* Adjust as needed */
+  margin-right: 10px;
+}
+
+.nav-links ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: var(--text-color-dark);
+  font-weight: 500;
+  text-decoration: none;
+  padding: 5px 0;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--primary-color);
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 100%;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--primary-color);
+}
+
+.navbar-login a {
+  background-color: var(--bg-color-dark);
+  color: #ffffff;
+  padding: 10px 24px;
+  border-radius: 50px;
+  border: 2px solid var(--bg-color-dark);
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.navbar-login a:hover {
+  background-color: #ffffff;
+  color: var(--bg-color-dark);
+}
+
+.navbar-login a::after {
+  display: none; /* Hide underline for login button */
+}
+
+.theme-toggle-item {
+  display: flex;
+  align-items: center;
+}
+
+.theme-switcher {
+  display: flex;
+  background-color: var(--bg-color-secondary);
+  padding: 4px;
+  border-radius: 30px;
+  border: 1px solid var(--border-color);
+}
+
+.theme-btn {
+  border: none;
+  background: none;
+  padding: 5px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-color-dark);
+  transition: all 0.3s ease;
+}
+
+.theme-btn.active {
+  background-color: var(--bg-color-light);
+  box-shadow: var(--shadow-light);
+}
+
+/* Mobile Menu */
+.menu-icon {
+  display: none;
+  cursor: pointer;
+}
+
+.menu-icon div {
+  width: 25px;
+  height: 3px;
+  background-color: var(--text-color-dark);
+  margin: 5px;
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    position: absolute;
+    top: 70px; /* Adjust based on navbar height */
+    left: 0;
+    background-color: var(--bg-color-light);
+    box-shadow: var(--shadow-medium);
+    padding: 20px 0;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+}

@@ -1,0 +1,49 @@
+.login-page {
+  background-color: var(--bg-color-secondary);
+  min-height: calc(100vh - 120px); /* Adjust based on Navbar/Footer height */
+}
+
+.login-container {
+  background-color: var(--bg-color-light);
+  padding: 50px;
+  border-radius: 10px;
+  box-shadow: var(--shadow-medium);
+  max-width: 450px;
+  width: 100%;
+  text-align: center;
+}
+
+.login-container .header-section {
+  margin-bottom: 30px;
+}
+
+.login-container .header-title {
+  font-size: 2em;
+}
+
+.login-form input[type="email"],
+.login-form input[type="password"] {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-family: var(--font-family-primary);
+  font-size: 1em;
+}
+
+.login-form input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(var(--primary-color-rgb), 0.2);
+}
+
+.login-form button {
+  width: 100%;
+}
+
+.signup-link {
+  margin-top: 25px;
+  font-size: 1em;
+  color: #666;
+}

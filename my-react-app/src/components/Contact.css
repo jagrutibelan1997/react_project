@@ -1,0 +1,59 @@
+.contact-page {
+  background-color: var(--bg-color-secondary);
+}
+
+.contact-content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  margin-top: 40px;
+}
+
+.contact-form-container,
+.company-details {
+  background-color: var(--bg-color-light);
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: var(--shadow-light);
+}
+
+.contact-form-container h3,
+.company-details h3 {
+  font-size: 1.8em;
+  margin-bottom: 25px;
+  color: var(--primary-color);
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-family: var(--font-family-primary);
+  font-size: 1em;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(var(--primary-color-rgb), 0.2); /* Assuming RGB variable for primary color */
+}
+
+.company-details p {
+  margin-bottom: 15px;
+  line-height: 1.7;
+}
+
+@media (max-width: 992px) {
+  .contact-content-grid {
+    grid-template-columns: 1fr;
+  }
+}

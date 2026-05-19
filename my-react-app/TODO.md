@@ -1,0 +1,21 @@
+# TODO
+
+- [x] Install `react-router-dom` dependency
+- [ ] Create `src/assets/` folder for images (e.g., `logo.png`, `hero-bg.jpg`, `meal-1.jpg`, etc.)
+- [x] Add global CSS styles in `src/index.css` for typography, colors, and basic resets. (Updated to navy blue)
+- [x] Create reusable `src/components/Button.jsx` component.
+- [x] Create reusable `src/components/Footer.jsx` component.
+- [x] Add page components under `src/pages/`: Home, MealPlans, Menu, Pricing, About, Contact, Login.
+- [x] Update `src/App.jsx` to use `BrowserRouter` + `Routes`/`Route` and render page components, Navbar, and Footer.
+- [x] Implement `src/components/Navbar.jsx` with logo, responsive design, and `Link` for navigation.
+- [x] Implement `src/components/Header.jsx` for shared section titles/subtitles.
+- [x] Populate `Home.jsx` with Hero, Featured Meal Plans, Why Choose Us, Healthy Food Cards, Testimonials, Pricing Preview sections.
+- [x] Populate `MealPlans.jsx` with hardware cards.
+- [x] Populate `Menu.jsx` with server configuration cards.
+- [x] Populate `Pricing.jsx` with pricing comparison cards.
+- [x] Populate `Contact.jsx` with a contact form and company details.
+- [x] Populate `Login.jsx` with a clean modern login UI.
+- [x] Populate `About.jsx` with placeholder content.
+- [ ] Verify with `npm run dev` that all navbar links navigate to the correct pages and the UI looks professional.
+- [x] Add .htaccess for Apache/Hostinger routing support.
+- [x] Update all placeholder images with relevant demo images.

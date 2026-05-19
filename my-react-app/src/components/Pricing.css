@@ -1,0 +1,91 @@
+.pricing-page {
+  background-color: var(--bg-color-secondary);
+}
+
+.pricing-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+  margin-bottom: 50px;
+}
+
+.pricing-card {
+  background-color: var(--bg-color-light);
+  border-radius: 10px;
+  box-shadow: var(--shadow-light);
+  padding: 40px 30px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.pricing-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-medium);
+  border-color: var(--primary-color);
+}
+
+.pricing-card.popular {
+  border-color: var(--primary-color);
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-medium);
+}
+
+.popular-badge {
+  position: absolute;
+  top: 20px;
+  right: -30px;
+  background-color: var(--secondary-color);
+  color: var(--text-color-dark);
+  padding: 5px 30px;
+  font-size: 0.85em;
+  font-weight: 600;
+  text-transform: uppercase;
+  transform: rotate(45deg);
+  transform-origin: center;
+}
+
+.pricing-card h3 {
+  font-size: 1.8em;
+  margin-bottom: 20px;
+  color: var(--text-color-dark);
+}
+
+.price-display {
+  margin-bottom: 30px;
+}
+
+.price-display .currency {
+  font-size: 1.5em;
+  vertical-align: super;
+}
+
+.price-display .amount {
+  font-size: 3.5em;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.price-display .per-meal {
+  font-size: 1em;
+  color: #777;
+}
+
+.features-list {
+  list-style: none;
+  margin-bottom: 30px;
+}
+
+.features-list li {
+  padding: 8px 0;
+  color: #555;
+  font-size: 1em;
+}
+
+.pricing-note {
+  font-size: 0.9em;
+  color: #888;
+}

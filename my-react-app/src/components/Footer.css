@@ -1,0 +1,50 @@
+.footer {
+  background-color: var(--bg-color-dark);
+  color: var(--text-color-light);
+  padding: 40px 0;
+  font-size: 0.9em;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.footer-brand {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-logo {
+  height: 40px; /* Adjust as needed */
+  margin-bottom: 15px;
+}
+
+.footer-brand p {
+  margin: 0;
+  color: #bbb;
+}
+
+.footer-nav {
+  flex: 1;
+  min-width: 150px;
+}
+
+.footer-nav ul {
+  list-style: none;
+}
+
+.footer-nav li {
+  margin-bottom: 10px;
+}
+
+.footer-nav a {
+  color: var(--text-color-light);
+  transition: color 0.3s ease;
+}
+.footer-nav a:hover {
+  color: var(--primary-color);
+}

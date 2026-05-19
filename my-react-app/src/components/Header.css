@@ -1,0 +1,15 @@
+.header-section {
+  margin-bottom: 40px;
+}
+
+.header-title {
+  font-size: 2.5em;
+  color: var(--text-color-dark);
+  margin-bottom: 10px;
+}
+
+.header-subtitle {
+  font-size: 1.1em;
+  color: #777;
+  margin-bottom: 15px;
+}

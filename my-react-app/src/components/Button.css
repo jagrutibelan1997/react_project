@@ -1,0 +1,45 @@
+.button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: var(--font-family-primary);
+  font-size: 1em;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.button.primary {
+  background-color: var(--primary-color);
+  color: var(--text-color-light);
+}
+
+.button.primary:hover {
+  background-color: #002347; /* Darker Navy */
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-medium);
+}
+
+.button.secondary {
+  background-color: var(--secondary-color);
+  color: var(--text-color-dark);
+}
+
+.button.secondary:hover {
+  background-color: darken(var(--secondary-color), 10%); /* Placeholder for CSS preprocessor or manual adjustment */
+  background-color: #FFA000; /* Darker amber */
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-medium);
+}
+
+.button.small {
+  padding: 8px 15px;
+  font-size: 0.9em;
+}
+
+.button.large {
+  padding: 15px 30px;
+  font-size: 1.1em;
+}
